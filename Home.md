@@ -8,7 +8,7 @@ Instagenda
 
 ## Analyse
 
-* [Cahier des charges](https://github.com/HE-Arc/T-Caps/wiki/Cahier-des-charges)
+* [Cahier des charges](https://github.com/HE-Arc/Instagenda/wiki/Cahier-des-charges)
 
 ## Conception
 
