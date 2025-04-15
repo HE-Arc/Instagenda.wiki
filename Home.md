@@ -12,7 +12,7 @@ Instagenda
 
 ## Conception
 
-* [Schéma de base de donnees](https://github.com/user-attachments/assets/ffef88db-c5c5-41aa-93c4-afcb6416e421)
+* [Schéma de base de donnees](https://github.com/user-attachments/assets/e5417c1d-3560-4fb9-b572-fca86dbbf08d)
 * [Maquette](https://www.figma.com/design/gPMYDudTkBQ7Wq59KRfyAA/Instagenda?node-id=0-1&t=IIqEhqrlxga2iOes-1)
 
 
